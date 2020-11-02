@@ -1,2 +1,4 @@
-# Real time Estimate of Mask Adherence Project
+# Johns Hopkins Mask Adherence Project in Real-Time
 ## Date November 2020
+### Team: 
+### Professors: 
